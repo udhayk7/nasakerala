@@ -1,0 +1,4 @@
+<svg width="300" height="300" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="150" cy="150" r="148" fill="#1D4ED8" stroke="#FC3D21" stroke-width="2"/>
+  <text x="150" y="160" font-family="Arial" font-size="20" fill="white" text-anchor="middle">SPEAKER 4</text>
+</svg>
