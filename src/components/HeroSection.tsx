@@ -1,6 +1,6 @@
 'use client';
 
-import { motion } from 'framer-motion';
+import { motion, Variants } from 'framer-motion';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useEffect, useRef } from 'react';
@@ -85,14 +85,14 @@ const HeroSection = () => {
   const nebulaId = "nebula-filter";
   
   // Enhanced animation variants for the flowing text effect
-  const flowingTextVariants = {
+  const flowingTextVariants: Variants = {
     animate: {
       backgroundPosition: ["0% center", "200% center"],
       transition: {
         duration: 15, // Increased duration for smoother effect
-        ease: "easeInOut", // Changed from linear to easeInOut for smoother transitions
+        ease: "easeInOut" as any, // Type assertion for ease
         repeat: Infinity,
-        repeatType: "loop" // Ensures smooth looping
+        repeatType: "loop" as const
       },
     },
   };
@@ -150,7 +150,6 @@ const HeroSection = () => {
                 WebkitBackgroundClip: "text",
                 WebkitTextFillColor: "transparent",
                 backgroundClip: "text",
-                textFillColor: "transparent",
                 filter: "drop-shadow(0 0 8px rgba(252, 61, 33, 0.5))"
               }}
             >
